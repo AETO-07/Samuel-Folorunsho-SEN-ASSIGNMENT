@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Flex calculator</string>
+    <string name="error">Error</string>
+    <string name="expression_display">Expression Display</string>
+</resources>

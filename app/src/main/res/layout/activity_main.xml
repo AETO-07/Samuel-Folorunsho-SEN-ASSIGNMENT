@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2"
+        android:orientation="vertical"
+        android:gravity="bottom">
+        <EditText
+            android:id="@+id/Flexexpress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@null"
+            android:text="0"
+            android:textColor="#A5A5A5"
+            android:textSize="32sp"
+            android:gravity="end"
+            android:padding="8dp"
+            android:inputType="none"
+            android:focusable="false"
+            android:importantForAutofill="no"
+            android:contentDescription="Expression Display"/>
+        <TextView
+            android:id="@+id/Flexresult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:padding="8dp"
+            android:textColor="#FFFFFF"
+            android:textSize="48sp"
+            android:textStyle="bold"
+            android:text=""/>
+    </LinearLayout>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="5"
+        android:columnCount="4"
+        android:rowCount="6">
+
+        <!-- Row 1 -->
+        <Button android:id="@+id/button_ac" android:text="AC" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#A5A5A5" android:textColor="#000000" android:textSize="24sp" app:cornerRadius="24dp" />
+        <Button android:id="@+id/button_bracket_open" android:text="(" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#505050" android:textSize="24sp" android:textColor="#FFFFFF" app:cornerRadius="24dp" />
+        <Button android:id="@+id/button_bracket_close" android:text=")" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#505050" android:textSize="24sp" android:textColor="#FFFFFF" app:cornerRadius="24dp" />
+        <Button android:id="@+id/button_divide" android:text="/" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#FF9500" android:textSize="24sp" android:textColor="#FFFFFF" app:cornerRadius="24dp" />
+
+        <!-- Row 2 -->
+        <Button android:id="@+id/button_7" android:text="7" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#333333" android:textSize="24sp" android:textColor="#FFFFFF" app:cornerRadius="24dp" />
+        <Button android:id="@+id/button_8" android:text="8" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#333333" android:textSize="24sp" android:textColor="#FFFFFF" app:cornerRadius="24dp" />
+        <Button android:id="@+id/button_9" android:text="9" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#333333" android:textSize="24sp" android:textColor="#FFFFFF" app:cornerRadius="24dp" />
+        <Button android:id="@+id/button_multiply" android:text="*" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#FF9500" android:textSize="24sp" android:textColor="#FFFFFF" app:cornerRadius="24dp" />
+
+        <!-- Row 3 -->
+        <Button android:id="@+id/button_4" android:text="4" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#333333" android:textSize="24sp" android:textColor="#FFFFFF" app:cornerRadius="24dp" />
+        <Button android:id="@+id/button_5" android:text="5" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#333333" android:textSize="24sp" android:textColor="#FFFFFF" app:cornerRadius="24dp" />
+        <Button android:id="@+id/button_6" android:text="6" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#333333" android:textSize="24sp" android:textColor="#FFFFFF" app:cornerRadius="24dp" />
+        <Button android:id="@+id/button_subtract" android:text="-" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#FF9500" android:textSize="24sp" android:textColor="#FFFFFF" app:cornerRadius="24dp" />
+
+        <!-- Row 4 -->
+        <Button android:id="@+id/button_1" android:text="1" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#333333" android:textSize="24sp" android:textColor="#FFFFFF" app:cornerRadius="24dp" />
+        <Button android:id="@+id/button_2" android:text="2" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#333333" android:textSize="24sp" android:textColor="#FFFFFF" app:cornerRadius="24dp" />
+        <Button android:id="@+id/button_3" android:text="3" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#333333" android:textSize="24sp" android:textColor="#FFFFFF" app:cornerRadius="24dp" />
+        <Button android:id="@+id/button_plus" android:text="+" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#FF9500" android:textSize="24sp" android:textColor="#FFFFFF" app:cornerRadius="24dp" />
+
+        <!-- Row 5 -->
+        <Button android:id="@+id/button_0" android:text="0" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#333333" android:textSize="24sp" android:textColor="#FFFFFF" app:cornerRadius="24dp" />
+        <Button android:id="@+id/button_dot" android:text="." android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#333333" android:textSize="24sp" android:textColor="#FFFFFF" app:cornerRadius="24dp" />
+        <Button android:id="@+id/button_percent" android:text="%" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#505050" android:textSize="24sp" android:textColor="#FFFFFF" app:cornerRadius="24dp" />
+        <Button android:id="@+id/Equalsbutton" android:text="=" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_rowSpan="2" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#FF9500" android:textSize="48sp" android:textColor="#FFFFFF" app:cornerRadius="24dp" />
+
+        <!-- Row 6 -->
+        <Button android:id="@+id/Sinbutton" android:text="sin" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#505050" android:textSize="20sp" android:textColor="#FFFFFF" android:textAllCaps="false" app:cornerRadius="24dp" />
+        <Button android:id="@+id/Cosbutton" android:text="cos" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#505050" android:textSize="20sp" android:textColor="#FFFFFF" android:textAllCaps="false" app:cornerRadius="24dp" />
+        <Button android:id="@+id/button_tan" android:text="tan" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_gravity="fill" android:layout_margin="4dp" android:backgroundTint="#505050" android:textSize="20sp" android:textColor="#FFFFFF" android:textAllCaps="false" app:cornerRadius="24dp" />
+
+    </GridLayout>
+
+</LinearLayout>
